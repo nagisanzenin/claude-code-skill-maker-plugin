@@ -38,4 +38,4 @@ Triggers when you want to create a new skill or plugin:
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
